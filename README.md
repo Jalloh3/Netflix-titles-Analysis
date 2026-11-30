@@ -43,7 +43,7 @@ The revised notebook covers:
 
 This is an analysis of catalogue metadata. It does not measure viewership, revenue, audience engagement, or title performance. Multi-country, multi-genre, and cast fields are expanded for counting, so their totals can exceed the number of titles.
 
-The original notebook's saved outputs show 8,807 rows and 12 columns, which is consistent with the widely used Kaggle dataset. However, the revised notebook has not yet been run against the downloaded CSV in this environment. Its calculated results should be treated as unverified until it is executed with the dataset.
+The original notebook's saved outputs show 8,807 rows and 12 columns, which is consistent with the widely used Kaggle dataset. The revised notebook was run in Google Colab by the project owner and completed without errors. The committed notebook file may not include the executed outputs yet; save the executed copy with outputs if you want GitHub visitors to see the charts and results directly.
 
 ## Running the notebook
 
