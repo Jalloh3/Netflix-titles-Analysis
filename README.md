@@ -10,9 +10,13 @@ An exploratory data analysis of Netflix movies and TV shows using Python. The pr
 
 ## Dataset
 
-The revised notebook expects the commonly used Netflix Movies and TV Shows CSV file named `netflix_titles.csv`. The dataset is not included in this repository.
+The revised notebook expects the `netflix_titles.csv` file from the **Netflix Movies and TV Shows** dataset by Shivam Bansal.
 
-Place the CSV beside the notebook, or upload it when prompted in Google Colab. The revised notebook checks the expected columns and handles dates, missing values, duplicate rows, and runtime values mistakenly present in the rating field.
+- Official dataset page: https://www.kaggle.com/datasets/shivamb/netflix-shows
+- Expected file: `netflix_titles.csv`
+- Expected fields: `show_id`, `type`, `title`, `director`, `cast`, `country`, `date_added`, `release_year`, `rating`, `duration`, `listed_in`, and `description`.
+
+Download the CSV from Kaggle and place it beside the notebook, or upload it when prompted in Google Colab. The dataset is not stored in this repository.
 
 ## Tools
 
@@ -39,7 +43,7 @@ The revised notebook covers:
 
 This is an analysis of catalogue metadata. It does not measure viewership, revenue, audience engagement, or title performance. Multi-country, multi-genre, and cast fields are expanded for counting, so their totals can exceed the number of titles.
 
-The revised notebook has not been executed in this repository because the CSV dataset is not included. Run it with the dataset before treating any calculated results as verified.
+The original notebook's saved outputs show 8,807 rows and 12 columns, which is consistent with the widely used Kaggle dataset. However, the revised notebook has not yet been run against the downloaded CSV in this environment. Its calculated results should be treated as unverified until it is executed with the dataset.
 
 ## Running the notebook
 
