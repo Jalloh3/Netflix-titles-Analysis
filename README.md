@@ -16,7 +16,7 @@ The revised notebook expects the `netflix_titles.csv` file from the **Netflix Mo
 - Expected file: `netflix_titles.csv`
 - Expected fields: `show_id`, `type`, `title`, `director`, `cast`, `country`, `date_added`, `release_year`, `rating`, `duration`, `listed_in`, and `description`.
 
-Download the CSV from Kaggle and place it beside the notebook, or upload it when prompted in Google Colab. The dataset is not stored in this repository.
+The revised notebook now tries these options in order: (1) use `netflix_titles.csv` if it is beside the notebook; (2) download the CSV from the public [GitHub Gist source](https://gist.github.com/athphane/ae227169537f4e2333f269569ba4d82f); (3) offer a manual upload in Google Colab if the download fails. The dataset itself is not stored in this repository. The Kaggle dataset page remains the primary dataset reference.
 
 ## Tools
 
@@ -53,7 +53,7 @@ Install the dependencies:
 pip install pandas numpy matplotlib seaborn jupyter
 ```
 
-Then place `netflix_titles.csv` in the project folder and open:
+Open the notebook in Google Colab or Jupyter. It will attempt to fetch the dataset automatically. You can also place `netflix_titles.csv` in the project folder. To run locally, open:
 
 ```bash
 jupyter notebook Netflix_Titles_Analysis_Revised.ipynb
